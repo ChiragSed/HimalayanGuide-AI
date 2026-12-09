@@ -1,0 +1,1 @@
+"""HimalayanGuide AI Streamlit application."""

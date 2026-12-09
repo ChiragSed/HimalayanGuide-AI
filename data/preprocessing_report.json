@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "feature_version": "1.0",
+  "data_source": "synthetic",
+  "generation": {
+    "method": "feature-based simulation with user/destination effects and noise",
+    "seed": 42,
+    "users": 120,
+    "ratings_per_user": 12
+  },
+  "input_file": "C:\\Users\\Chirag\\Desktop\\HimalayanGuide-AI\\data\\raw\\synthetic_survey.csv",
+  "input_sha256": "01f06a6581cf7c702b4e3f2308decde365c67c53ebbf55cf32802ae11a15d08a",
+  "catalog_file": "C:\\Users\\Chirag\\Desktop\\HimalayanGuide-AI\\data\\destinations.csv",
+  "catalog_sha256": "45588df8be34f6c94fa594335010f94c142ad4984a9b2c5482996900529e2275",
+  "cleaning": {
+    "input_rows": 1440,
+    "normalized_rows": 1440,
+    "duplicates_removed": 0
+  },
+  "users": 120,
+  "destinations": 60,
+  "interaction_rows": 7200,
+  "rated_interactions": 1440,
+  "unrated_interactions": 5760,
+  "positive_labels": 599,
+  "negative_labels": 841,
+  "missing_ages": 0,
+  "features": [
+    "budget_match",
+    "duration_match",
+    "interest_similarity",
+    "fitness_match",
+    "season_match",
+    "activity_match",
+    "difficulty_match"
+  ],
+  "cost_proxies_npr": {
+    "low": 5000.0,
+    "medium": 20000.0,
+    "high": 60000.0
+  },
+  "split_group": "user_id",
+  "output_sha256": {
+    "user_preferences.csv": "fa6cff07596c0dbcfd4a04b09773dede8dcaee642533e3b8cf99a3a723f5a44e",
+    "user_destination_interactions.csv": "a5bdd9f282eed97495aa69126980f915bfa8aa725c8394bc29fe809e56bc4c75"
+  },
+  "warnings": [
+    "Synthetic demonstration data: performance on these labels is not evidence of traveler satisfaction."
+  ]
+}
